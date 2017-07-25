@@ -1,4 +1,4 @@
 Welcome to the aws wiki!
 
-* Features of AWS cloud computing platform
+* [AWS Features of CCP](AWS-Features-of-Cloud-Computing-Platform)
 
